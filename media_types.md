@@ -17,5 +17,5 @@ ruby 正则定义如下：
 ```
 
 ## 参考资料
-[OpenAPI media spec](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md#media-types)
-[github media](https://developer.github.com/v3/media)
+* [OpenAPI media spec](https://github.com/OAI/OpenAPI-Specification/blob/master/versions/3.0.2.md#media-types)
+* [github media](https://developer.github.com/v3/media)
